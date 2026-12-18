@@ -2,7 +2,7 @@
 
 ## Learning path
 
-1. **Introduction to Networking** — Already present in your repository — keep your existing file.
+1. **Introduction to Networking** —
 2. **LAN, MAN and WAN** — [02-lan-man-and-wan.md](02-lan-man-and-wan.md)
 3. **IP Addressing** — [03-ip-addressing.md](03-ip-addressing.md)
 4. **Public vs Private IP** — [04-public-vs-private-ip.md](04-public-vs-private-ip.md)
