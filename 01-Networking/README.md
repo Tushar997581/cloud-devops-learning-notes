@@ -2,7 +2,7 @@
 
 ## Learning path
 
-1. **Introduction to Networking** —
+1. **Introduction to Networking** —01-Introduction-to-Networking.md
 2. **LAN, MAN and WAN** — [02-lan-man-and-wan.md](02-lan-man-and-wan.md)
 3. **IP Addressing** — [03-ip-addressing.md](03-ip-addressing.md)
 4. **Public vs Private IP** — [04-public-vs-private-ip.md](04-public-vs-private-ip.md)
